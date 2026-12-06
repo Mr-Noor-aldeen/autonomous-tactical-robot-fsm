@@ -4,7 +4,8 @@
 
 // --- Network Settings ---
 const char* ssid = "NOURALDIN71604";
-const char* password = "12345678";
+#include "secrets.h"
+const char* password = WIFI_PASSWORD;
 
 // --- Pins ---
 #define TRIG_PIN 12
